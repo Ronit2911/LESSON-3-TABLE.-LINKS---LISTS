@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title> Table Example </title>
+    </head>
+    <body>
+        <table border ="5">
+            <thead>
+            <tr> 
+                <th> Name </th>
+                <th> Nation </th>
+                <th> Position </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td> Virat Kohli </td>
+                <td> India </td>
+                <td> Batsman </td>
+            </tr>
+            <tr>
+                <td> Rohit Sharma </td>
+                <td> India </td>
+                <td> Batsman </td>
+            </tr>
+            <tr>
+                <td> Mitchell Starc </td>
+                    <td> Australia </td>
+                    <td> Bowler </td>
+                </tr>
+                <tr> 
+                    <td> M.S Dhoni </td>
+                    <td> India </td>
+                    <td> Wicket Keeper </td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+    </html>
